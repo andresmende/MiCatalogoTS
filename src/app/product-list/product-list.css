@@ -1,0 +1,86 @@
+.list-container{
+    background-color: rgb(254, 212, 219);
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    color: darkslateblue;
+     font-weight: 800;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+}
+
+#null{
+     display: flex;
+    justify-content: center;
+    color: darkslateblue;
+     font-weight: 800;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+}
+
+.product-card {
+  background-color: #ffe0e6; /* Un rosa suave */
+  border: 1px solid #ffc0cb; /* Borde rosa más oscuro */
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.delete-btn {
+  background-color: #dc3545; /* Rojo */
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #c82333; /* Rojo más oscuro al pasar el ratón */
+}
+
+.product-card .name {
+  color: #333; /* Color de texto oscuro */
+  font-weight: bold;
+}
+
+.product-card .price {
+  color: #007bff; /* Color azul para el precio */
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+.product-card .id {
+  color: #6c757d; /* Color gris para el ID */
+  font-size: 0.8em;
+}
+
+.list-container {
+  margin-top: 30px;
+  
+  background-color: #e6e1f483;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.list-container h2 {
+  text-align: center;
+  color: #343a40;
+  margin-bottom: 25px;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6c757d;
+  padding: 20px;
+  border: 1px dashed #ced4da;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+

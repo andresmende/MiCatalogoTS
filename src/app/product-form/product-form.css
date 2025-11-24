@@ -1,0 +1,44 @@
+.form-container{
+    background-color: rgb(254, 212, 219);
+    margin-top: 10%;
+    margin-bottom: 10%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+h3{
+    color: darkslateblue;
+}
+
+.form-group{
+    margin-top: 6%;
+}
+label{
+    color: darkslateblue;
+}
+input{
+    background-color: rgb(244, 0, 0);
+}
+#name{
+    background-color: cadetblue;
+    color: darkslateblue;
+    width: 97%;
+}
+#price{
+    background-color: cadetblue;
+    color: darkslateblue;
+    width: 97%;
+}
+
+
+button{
+    margin-top: 5%;
+    background-color: cadetblue;
+    color: darkslateblue;
+    width: 100%;
+}
+
